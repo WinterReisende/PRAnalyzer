@@ -1,0 +1,1 @@
+REPO_LIST = ["https://github.com/jingyaogong/minimind", "https://github.com/espnet/espnet", "https://github.com/InternLM/MindSearch"]
